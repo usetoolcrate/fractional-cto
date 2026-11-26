@@ -8,6 +8,7 @@ Rules carried over from the site and the Brain: no prices, no knocking agencies,
 1. **Auto-tagging ON:** Admin → Account settings → Auto-tagging. GA4 needs it to see ad clicks.
 2. **Link GA4** (G-896FL0DLQD): Tools → Data manager → Google Analytics.
 3. **Import the conversion:** Goals → Conversions → Import from GA4 → `generate_lead`. It fires only when the free-review form is submitted.
+   - **Update 2026-11-26:** the GA4 import never recorded a lead, so a direct Google Ads tag now does the counting. `AW-968992271` loads on `/` and `/agencies`, and a successful form submit sends conversion `AW-968992271/1_NoCNaV_L8dEI_Mhs4D` ("Lead form submit (Ads tag)", primary). The GA4 `generate_lead` import is still there but set to secondary so a lead isn't counted twice. The schottkyfarm.com chicken form does not send the Ads conversion.
 4. Time zone is Pacific and can't be changed. That's fine; just remember reports run 2 hours behind Central.
 
 ## Shared settings (both campaigns)

@@ -396,6 +396,7 @@
   gtag('js', new Date());
 
   gtag('config', 'G-896FL0DLQD');
+  gtag('config', 'AW-968992271');
 </script>
 
 <!-- Meta Pixel Code -->
@@ -656,7 +657,10 @@ src="https://www.facebook.com/tr?id=2535747113554426&ev=PageView&noscript=1"
             form.hidden = true;
             document.getElementById('review-thanks').hidden = false;
             if (window.fbq) { fbq('track', 'Lead'); }
-            if (window.gtag) { gtag('event', 'generate_lead', {lead_source: 'agencies'}); }
+            if (window.gtag) {
+              gtag('event', 'generate_lead', {lead_source: 'agencies'});
+              gtag('event', 'conversion', {'send_to': 'AW-968992271/1_NoCNaV_L8dEI_Mhs4D', 'value': 1.0, 'currency': 'USD'});
+            }
           } else { throw new Error(res.message || 'submit failed'); }
         }).catch(function(){
           err.hidden = false; btn.disabled = false; btn.textContent = 'Start the conversation';
