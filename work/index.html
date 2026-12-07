@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recent work | Schottky LLC</title>
+<meta name="description" content="Websites and software built and run by Schottky LLC: a chef's ticketed farm dinners, a physical therapist, a breast cancer quilting nonprofit, a custom bakery, and two products of my own.">
+<link rel="canonical" href="https://schottky.com/work/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://schottky.com/work/">
+<meta property="og:title" content="Recent work | Schottky LLC">
+<meta property="og:description" content="Websites and software I built and still run, for small businesses, a nonprofit, and my own products.">
+<meta property="og:image" content="https://schottky.com/work/img/wildfoods-desk.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#faf8f4;--paper-deep:#f1ede5;--ink:#1c1e21;--ink-soft:#4a4f56;
+    --accent:#1f5c48;--accent-bright:#2b7a5f;--brass:#8a6420;--line:#e2dcd0;--card:#fff;--max:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:500;line-height:1.15;letter-spacing:-0.01em}
+  a{color:var(--accent)}
+  img{max-width:100%;display:block;height:auto}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:6px;z-index:100}
+  .skip:focus{left:8px}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:'Newsreader',serif;font-size:1.25rem;font-weight:600;color:var(--ink);text-decoration:none}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:28px;align-items:center;font-size:.92rem;font-weight:500}
+  .nav-links a{color:var(--ink-soft);text-decoration:none}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--accent);color:#fff !important;padding:12px 26px;border-radius:6px;font-weight:600;font-size:.95rem;text-decoration:none}
+  .btn:hover{background:var(--accent-bright)}
+
+  .intro{padding:88px 0 40px}
+  .opener{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:var(--brass);margin-bottom:16px}
+  .intro h1{font-size:clamp(2.3rem,5vw,3.4rem);max-width:760px;margin-bottom:20px}
+  .intro p{font-size:1.12rem;color:var(--ink-soft);max-width:680px}
+  .toc{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:.95rem;list-style:none}
+
+  .case{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:72px}
+  .case:nth-of-type(even){background:var(--paper-deep)}
+  .case-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:start}
+  @media(max-width:900px){.case-grid{grid-template-columns:1fr;gap:28px}}
+  .shots{position:relative;padding-right:70px;padding-bottom:40px}
+  .shots .desk{border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(28,30,33,.10)}
+  .shots .phone{position:absolute;right:0;bottom:0;width:30%;max-width:170px;border-radius:16px;border:4px solid var(--ink);box-shadow:0 10px 24px rgba(28,30,33,.18)}
+  .kind{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--brass);margin-bottom:8px}
+  .case h2{font-size:clamp(1.7rem,3.2vw,2.2rem);margin-bottom:12px}
+  .case p{color:var(--ink-soft);margin-bottom:14px}
+  .case ul{margin:6px 0 18px 1.1em;color:var(--ink-soft)}
+  .case li{margin-bottom:6px}
+  .facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:.92rem;margin:18px 0 20px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+  .facts dt{font-weight:600;color:var(--ink)}
+  .facts dd{color:var(--ink-soft)}
+  .visit{font-weight:600}
+
+  .final{padding:80px 0;border-top:1px solid var(--line);text-align:center}
+  .final h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin-bottom:14px}
+  .final p{color:var(--ink-soft);max-width:620px;margin:0 auto 28px}
+  footer{border-top:1px solid var(--line);padding:36px 0;font-size:.85rem;color:var(--ink-soft)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media(max-width:700px){.nav-links a:not(.btn){display:none}.intro{padding:56px 0 28px}.case{padding:48px 0}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-896FL0DLQD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-896FL0DLQD');
+  gtag('config', 'AW-968992271');
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2535747113554426');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2535747113554426&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to the work</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">Schottky <span>LLC</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#offer">The Offer</a>
+      <a href="/#faq">Questions</a>
+      <a class="btn" href="/#contact">Book a Call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="intro">
+  <div class="wrap">
+    <p class="opener">Recent work</p>
+    <h1>Sites and software I built, and still run</h1>
+    <p>Four clients and two products of my own. Every one is live today, and every one is still looked after by me: updates, hosting, and the changes their owners ask for.</p>
+    <ul class="toc" aria-label="On this page">
+      <li><a href="#wild-foods">Wild Foods by Dyllan</a></li>
+      <li><a href="#keltner-pt">Jessica Keltner PT</a></li>
+      <li><a href="#willadenes-quilts">Willadene's Quilts</a></li>
+      <li><a href="#bum-steer-bakery">The Bum Steer Bakery</a></li>
+      <li><a href="#joe-weather">Joe Weather</a></li>
+      <li><a href="#homeschool-helper">HomeSchool Helper</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="case" id="wild-foods" aria-labelledby="wild-foods-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/wildfoods-desk.webp" width="1200" height="750" loading="lazy" alt="Wild Foods by Dyllan home page on a laptop: the headline 'The forest and field, served as fine dining' beside a photo of Chef Dyllan plating dishes, with buttons for upcoming farm dinners and booking a private chef.">
+      <img class="phone" src="/work/img/wildfoods-phone.webp" width="480" height="862" loading="lazy" alt="The same home page on a phone, menu links stacked above the headline.">
+    </div>
+    <div>
+      <p class="kind">Restaurant and events &middot; Springfield, Missouri</p>
+      <h2 id="wild-foods-h">Wild Foods by Dyllan</h2>
+      <p>Chef Dyllan Dale cooks farm-to-table dinners at Ozarks farms and works as a private chef. I replaced his old WordPress site with one that also runs the business side:</p>
+      <ul>
+        <li>Tickets for farm dinners and cooking classes sold on the site, with deposits and Missouri sales tax worked out on every order</li>
+        <li>A sales report with tax flags and a spreadsheet download, including his old shop's sales back to 2024</li>
+        <li>A recipe editor and event pages with photo galleries that Dyllan fills in himself</li>
+        <li>Private chef menus and inquiries, gift certificates, Google reviews</li>
+      </ul>
+      <dl class="facts">
+        <dt>Since</dt><dd>September 2026, on a monthly plan</dd>
+        <dt>What I do</dt><dd>Design, build, hosting, and every change since</dd>
+        <dt>Built with</dt><dd>React, Postgres, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://wildfoodsbydyllan.com/" rel="noopener">Visit wildfoodsbydyllan.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="keltner-pt" aria-labelledby="keltner-pt-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/keltner-desk.webp" width="1200" height="750" loading="lazy" alt="Jessica Keltner PT home page on a laptop: the headline 'Move Better. Feel Stronger. Thrive.' next to a photo of Jessica treating a patient in her clinic.">
+      <img class="phone" src="/work/img/keltner-phone.webp" width="480" height="862" loading="lazy" alt="The same page on a phone, with a large 'Call or Text' button under the headline.">
+    </div>
+    <div>
+      <p class="kind">Healthcare &middot; Springfield, Missouri</p>
+      <h2 id="keltner-pt-h">Jessica Keltner PT</h2>
+      <p>Jessica is a licensed physical therapist with her own practice. Her site has one job: turn a visitor into a phone call. So it says what she treats, shows what a visit looks like, uses a real photo from her clinic instead of stock, and puts "Call or Text" on every screen.</p>
+      <ul>
+        <li>What she treats and what a visit looks like, in plain words</li>
+        <li>Six hand-picked five-star Google reviews</li>
+        <li>Google Analytics and Search Console set up, so she can see what brings people in</li>
+      </ul>
+      <dl class="facts">
+        <dt>Since</dt><dd>July 2026</dd>
+        <dt>What I do</dt><dd>Design, build, hosting, updates</dd>
+        <dt>Built with</dt><dd>React, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://www.keltnerpt.com/" rel="noopener">Visit keltnerpt.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="willadenes-quilts" aria-labelledby="willadenes-quilts-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/quilts-desk.webp" width="1200" height="750" loading="lazy" alt="Willadene's Quilts home page on a laptop: the headline 'A quilt says what words can't: you are not alone' beside a photo of a bright yellow and blue quilt reading 'Let the sunshine in', with a 'Sponsor a quilt, $100' button.">
+      <img class="phone" src="/work/img/quilts-phone.webp" width="480" height="862" loading="lazy" alt="The same page on a phone, with the sponsor and volunteer buttons under the headline.">
+    </div>
+    <div>
+      <p class="kind">Nonprofit &middot; 501(c)(3)</p>
+      <h2 id="willadenes-quilts-h">Willadene's Quilts</h2>
+      <p>A nonprofit of volunteer home quilters who make quilts for women in breast cancer treatment and hand-deliver them, with Cedars-Sinai in Los Angeles as their home hospital. The founder, Kathy Patrick, named it after her mother. I rebuilt their site around the two things that keep it going: people who give, and people who sew.</p>
+      <ul>
+        <li>Their story, a gallery of the quilts, and stories from the women who received them</li>
+        <li>Sponsor a quilt for $100, with the donation options carried over from the old site</li>
+        <li>Donate and contact forms that reach the founder by email</li>
+      </ul>
+      <dl class="facts">
+        <dt>Since</dt><dd>October 2026, hosting paid yearly</dd>
+        <dt>What I do</dt><dd>Rebuild, content move, hosting, updates</dd>
+        <dt>Built with</dt><dd>React, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://willadenesquilts.org/" rel="noopener">Visit willadenesquilts.org</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="bum-steer-bakery" aria-labelledby="bum-steer-bakery-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/bumsteer-desk.webp" width="1200" height="750" loading="lazy" alt="The Bum Steer Bakery home page on a laptop: the bakery's cow logo over a soft photo of a flower-covered cake, the words 'Made with Love, Baked to Perfection', and an 'Order Your Treat' button.">
+      <img class="phone" src="/work/img/bumsteer-phone.webp" width="480" height="862" loading="lazy" alt="The same page on a phone, with the order button full width.">
+    </div>
+    <div>
+      <p class="kind">Custom bakery &middot; home business</p>
+      <h2 id="bum-steer-bakery-h">The Bum Steer Bakery</h2>
+      <p>Corey bakes custom cakes, cookies and cupcakes from scratch. The site shows her work, sets expectations on price and lead time, and sends every "I want one" to her order form.</p>
+      <ul>
+        <li>A gallery of her cakes and cookies, and base prices by size so customers know where they start</li>
+        <li>How to order in three steps, the two-week lead time, and a FAQ</li>
+        <li>Every order button goes to her order inquiry form; her Facebook reviews are on the page</li>
+      </ul>
+      <dl class="facts">
+        <dt>Since</dt><dd>July 2026</dd>
+        <dt>What I do</dt><dd>Design, build, hosting, updates</dd>
+        <dt>Built with</dt><dd>React, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://bum-steer-bakery.vercel.app/" rel="noopener">Visit The Bum Steer Bakery</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="joe-weather" aria-labelledby="joe-weather-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/joeweather-desk.webp" width="1200" height="750" loading="lazy" alt="Joe Weather home page on a laptop: a painted portrait of Joe and his Saint Bernard, Milt, over a sunset video of a misty lake, with the headline 'Tell me what you do outside. I'll tell you when to go.'">
+      <img class="phone" src="/work/img/joeweather-phone.webp" width="480" height="862" loading="lazy" alt="The same app on a phone, showing Joe, Milt and the 'Get started' button.">
+    </div>
+    <div>
+      <p class="kind">My own product &middot; SaaS built from scratch</p>
+      <h2 id="joe-weather-h">Joe Weather</h2>
+      <p>Tell Joe what you do outside and where. He finds your best days in the next 16. A weather app answers "will it rain?"; Joe answers "should I go?", because every activity cares about different things. I designed and built it from the first line of code.</p>
+      <ul>
+        <li>A scoring engine that grades every hour on what matters for the activity: swell, tide, wind against the beach, river flow, fresh snow, moon, even the aurora forecast; one bad factor sinks a day and official warnings veto it</li>
+        <li>Data from NOAA, USGS, the USDA snow network and Open-Meteo, combined and cached at the edge</li>
+        <li>Works signed out; sign in with a code by email to sync your spots across phone and laptop; installs on a phone like an app</li>
+        <li>Painted characters and video that follow the forecast, so the verdict shows before you read a word</li>
+      </ul>
+      <dl class="facts">
+        <dt>Status</dt><dd>Free early release, 2026</dd>
+        <dt>Built with</dt><dd>TypeScript, React, Postgres, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://joeweather.app/" rel="noopener">Try Joe Weather</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="homeschool-helper" aria-labelledby="homeschool-helper-h">
+  <div class="wrap case-grid">
+    <div class="shots">
+      <img class="desk" src="/work/img/homeschool-desk.webp" width="1200" height="750" loading="lazy" alt="HomeSchool Helper home page on a laptop: the headline 'All things homeschool, all in one place' with floating subject tags for Language Arts, Science, Mathematics and History around an hours-by-subject badge.">
+      <img class="phone" src="/work/img/homeschool-phone.webp" width="480" height="862" loading="lazy" alt="The same page on a phone, with the 'Get Started Free' button.">
+    </div>
+    <div>
+      <p class="kind">My own product &middot; web app</p>
+      <h2 id="homeschool-helper-h">HomeSchool Helper</h2>
+      <p>Homeschooling families in many states have to log instruction hours by subject. HomeSchool Helper replaces the spreadsheet: add your children and subjects, set the hours your state requires, and log time from any device.</p>
+      <ul>
+        <li>A dashboard of each child's progress toward required hours, with badges at milestones</li>
+        <li>Grades, read-aloud time, outdoor hours, volunteer hours, and an expense tracker with CSV export</li>
+        <li>Accounts that sync across devices, and subscription billing through Stripe built in</li>
+      </ul>
+      <dl class="facts">
+        <dt>Since</dt><dd>January 2026</dd>
+        <dt>Built with</dt><dd>React, Node, Postgres, Stripe, Vercel</dd>
+      </dl>
+      <a class="visit" href="https://homeschoolhelper.app/" rel="noopener">Visit homeschoolhelper.app</a>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-h">
+  <div class="wrap">
+    <h2 id="final-h">Want yours looked after like these?</h2>
+    <p>Start with a free review of your site. You get an honest list of what to fix, cheapest fixes first, whether or not you hire me.</p>
+    <a class="btn" href="/#contact">Get the free review</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Schottky LLC &middot; Missouri, USA</div>
+    <div><a href="/">Home</a> &middot; <a href="/#offer">Offer</a> &middot; <a href="/agencies">For agencies</a> &middot; <a href="/#contact">Contact</a></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -377,6 +377,27 @@
   }
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
+
+  /* ---------- recent work ---------- */
+  .work{background:var(--paper-deep)}
+  .work .opener{font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:#8a6420;margin-bottom:16px}
+  .work h2{font-size:clamp(1.9rem,3.8vw,2.7rem);margin-bottom:16px;max-width:720px}
+  .work .lead{color:var(--ink-soft);max-width:680px;margin-bottom:48px;font-size:1.08rem}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;list-style:none}
+  @media(max-width:980px){.work-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}}
+  .work-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+  .work-card img{aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);width:100%;height:auto}
+  .work-card div{padding:22px 24px 24px}
+  .work-card .kind{font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#8a6420;margin-bottom:6px}
+  .work-card h3{font-size:1.35rem;margin-bottom:8px}
+  .work-card h3 a{color:var(--ink)}
+  .work-card h3 a::after{content:"";position:absolute;inset:0}
+  .work-card h3 a:focus-visible{outline:none}
+  .work-card:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+  .work-card:hover{border-color:var(--accent)}
+  .work-card p{color:var(--ink-soft);font-size:.95rem;line-height:1.55}
+  .work-more{text-align:center;margin-top:40px}
+
   @media(max-width:700px){
     .nav-links a:not(.btn){display:none}
     section{padding:64px 0}
@@ -421,6 +442,7 @@ src="https://www.facebook.com/tr?id=2535747113554426&ev=PageView&noscript=1"
     <div class="logo">Schottky <span>LLC</span></div>
     <nav class="nav-links">
       <a href="#offer">The Offer</a>
+      <a href="/work/">Work</a>
       <a href="#no-timesheets">How It Works</a>
       <a href="#faq">Questions</a>
       <a class="btn" href="#contact">Book a Call</a>
@@ -611,6 +633,41 @@ src="https://www.facebook.com/tr?id=2535747113554426&ev=PageView&noscript=1"
 
     <p class="beyond-note">Have a product idea or a business process that needs real software?
     Bring it to the <a href="#contact">free review</a>. I'll help you define the practical next step.</p>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <p class="opener">Recent work</p>
+    <h2>Sites and software I built, and still run</h2>
+    <p class="lead">A chef who sells his farm dinners online, a physical therapist, a breast cancer quilting nonprofit, a custom bakery, and two products of my own. All live, all still looked after by me.</p>
+    <ul class="work-grid">
+      <li class="work-card">
+        <img src="/work/img/wildfoods-desk.webp" width="1200" height="750" loading="lazy" alt="">
+        <div>
+          <p class="kind">Restaurant and events &middot; Springfield, MO</p>
+          <h3><a href="/work/#wild-foods">Wild Foods by Dyllan</a></h3>
+          <p>Farm dinner and class tickets sold on the site, with deposits, sales tax and a sales report the chef downloads himself.</p>
+        </div>
+      </li>
+      <li class="work-card">
+        <img src="/work/img/quilts-desk.webp" width="1200" height="750" loading="lazy" alt="">
+        <div>
+          <p class="kind">Nonprofit &middot; 501(c)(3)</p>
+          <h3><a href="/work/#willadenes-quilts">Willadene's Quilts</a></h3>
+          <p>Volunteers who quilt for women in breast cancer treatment. Rebuilt around sponsors and quilters, with donations that reach the founder.</p>
+        </div>
+      </li>
+      <li class="work-card">
+        <img src="/work/img/joeweather-desk.webp" width="1200" height="750" loading="lazy" alt="">
+        <div>
+          <p class="kind">My own product &middot; SaaS</p>
+          <h3><a href="/work/#joe-weather">Joe Weather</a></h3>
+          <p>Built from scratch: scores the next 16 days for surfing, fishing, skiing and more, from NOAA, USGS and snow data.</p>
+        </div>
+      </li>
+    </ul>
+    <p class="work-more"><a class="btn ghost" href="/work/">See all six projects</a></p>
   </div>
 </section>
 
@@ -920,7 +977,7 @@ src="https://www.facebook.com/tr?id=2535747113554426&ev=PageView&noscript=1"
 <footer>
   <div class="wrap">
     <div>© 2026 Schottky LLC · Missouri, USA</div>
-    <div><a href="#offer">Offer</a> · <a href="#faq">Questions</a> · <a href="/agencies">For agencies</a> · <a href="#contact">Contact</a></div>
+    <div><a href="#offer">Offer</a> · <a href="/work/">Work</a> · <a href="#faq">Questions</a> · <a href="/agencies">For agencies</a> · <a href="#contact">Contact</a></div>
   </div>
 </footer>
 
